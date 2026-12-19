@@ -44,7 +44,8 @@ Settings, or use the ↑ / ↓ arrow keys.
 
 Every word is rated **easy** (a 5–7-year-old knows it), **medium** (an
 8–12-year-old knows it) or **hard** (teens and adults, but still mainstream).
-Choose which levels to play before each round.
+Choose which levels to play before each round. In decks about one show or
+franchise, easy means a casual viewer knows it and hard is for big fans.
 
 | Category | Easy | Medium | Hard |
 |---|---:|---:|---:|
@@ -53,7 +54,10 @@ Choose which levels to play before each round.
 | 🍕 Food | 59 | 58 | 49 |
 | 🏰 Disney & Pixar | 59 | 72 | 51 |
 | 📺 Cartoon Characters | 63 | 120 | 47 |
+| 🛋️ Our Shows | 73 | 105 | 102 |
+| 🍔 Bob's Burgers | 57 | 58 | 47 |
 | 🎬 Kids Movies | 57 | 61 | 53 |
+| 🎅 Christmas Movies | 55 | 68 | 53 |
 | 🌍 Countries | 23 | 38 | 38 |
 | 🗺️ US States | 14 | 27 | 10 |
 | 🗽 Famous Landmarks | 29 | 40 | 36 |
@@ -69,7 +73,7 @@ Choose which levels to play before each round.
 | 🏠 Around the House | 59 | 59 | 49 |
 | 🚗 Things That Go | 36 | 49 | 31 |
 
-20 decks, 3333 words
+23 decks, 3951 words
 
 Plus **Everything**, which mixes all of them and shows each word's category.
 Words don't repeat between rounds until a category runs low.

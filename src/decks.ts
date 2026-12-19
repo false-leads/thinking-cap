@@ -7,7 +7,8 @@ const files = import.meta.glob<Deck>('./decks/*.json', { eager: true, import: 'd
 
 /** Home-screen order. Decks not listed here go at the end, alphabetically. */
 const ORDER = [
-  'superheroes', 'animals', 'food', 'disney', 'cartoons', 'kids-movies',
+  'superheroes', 'animals', 'food', 'disney', 'cartoons', 'our-shows',
+  'bobs-burgers', 'kids-movies', 'christmas-movies',
   'countries', 'us-states', 'landmarks',
   'act-it-out', 'sing-it', 'video-games', 'storybook', 'fairy-tales',
   'toys-games', 'holidays', 'sports', 'jobs', 'around-the-house', 'vehicles',
